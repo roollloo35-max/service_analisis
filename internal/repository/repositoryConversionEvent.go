@@ -1,9 +1,9 @@
 package repository
 
 import (
-	"alisisService/internal/domain"
-	"alisisService/internal/repository/sqlc"
-	"alisisService/internal/repository/sqlc/ttd"
+	"alisis-service/internal/domain"
+	"alisis-service/internal/repository/sqlc"
+	"alisis-service/internal/repository/sqlc/ttd"
 
 	"context"
 )

@@ -1,4 +1,4 @@
-module alisisService
+module alisis-service
 
 go 1.26.5
 
