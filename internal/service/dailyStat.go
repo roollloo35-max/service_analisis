@@ -1,7 +1,7 @@
 package service
 
 import (
-	"alisisService/internal/domain"
+	"alisis-service/internal/domain"
 	"context"
 )
 

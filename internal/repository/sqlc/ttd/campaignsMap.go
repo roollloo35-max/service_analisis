@@ -1,8 +1,8 @@
 package ttd
 
 import (
-	"alisisService/internal/domain"
-	"alisisService/internal/repository/sqlc"
+	"alisis-service/internal/domain"
+	"alisis-service/internal/repository/sqlc"
 )
 
 func ToDomaintCampaign(com sqlc.Campaign) domain.Campaign {

@@ -1,7 +1,7 @@
 package ttd
 
 import (
-	"alisisService/internal/domain"
+	"alisis-service/internal/domain"
 
 	"github.com/shopspring/decimal"
 )

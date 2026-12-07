@@ -25,7 +25,7 @@ func (ad *AdPlatformRepo) Create(ctx context.Context, d domain.AdPlatform) (doma
 
 	platformRow, err := ad.Repo.CreatePlatform(ctx, dsr)
 	if err != nil {
-		return domain.AdPlatform{}, fmt.Errorf("erros create row", err)
+		return domain.AdPlatform{}, fmt.Errorf("errors create row: %v", err)
 	}
 
 	dom := ttd.ToDomain(platformRow)
@@ -38,7 +38,7 @@ func (ad *AdPlatformRepo) Get(ctx context.Context, id int64) (domain.AdPlatform,
 
 	oldPlatform, err := ad.Repo.GetAdPlatform(ctx, id)
 	if err != nil {
-		return domain.AdPlatform{}, fmt.Errorf("errors get", err)
+		return domain.AdPlatform{}, fmt.Errorf("errors get: %v", err)
 	}
 
 	dp := ttd.ToDomain(oldPlatform)

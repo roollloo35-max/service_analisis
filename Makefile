@@ -29,7 +29,7 @@ redis-cli: ## Открыть консоль Redis
 	docker compose exec redis redis-cli
 
 run: ## Запустить приложение
-	go run .
+	go run ./cmd/api/main.go
 
 test: ## Запустить тесты
 	go test ./...
@@ -39,6 +39,9 @@ vet: ## Статический анализ кода
 
 fmt: ## Отформатировать код
 	gofmt -w .
+
+clean cache: 
+	go clean -cache -testcache -modcache
 
 check: fmt vet test ## Форматирование, анализ и тесты
 
@@ -53,3 +56,6 @@ migrate-down: ## Откатить одну миграцию
 
 migrate-version: ## Показать версию миграций
 	migrate -path migrations -database "$(DATABASE_URL)" version
+
+migrate-force: ## Почистить миграцию 
+	migrate -path migrations -database "$(DATABASE_URL)" force
