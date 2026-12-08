@@ -29,13 +29,16 @@ redis-cli: ## Открыть консоль Redis
 	docker compose exec redis redis-cli
 
 run: ## Запустить приложение
-	go run ./cmd/api/main.go
+	cd back && go run ./cmd/api
 
 test: ## Запустить тесты
-	go test ./...
+	cd back && go test ./...
+
+test_race: ## Запустить тесты с проверкой гонки
+	cd back && go test -race ./...
 
 vet: ## Статический анализ кода
-	go vet ./...
+	cd back && go vet ./...
 
 fmt: ## Отформатировать код
 	gofmt -w .
